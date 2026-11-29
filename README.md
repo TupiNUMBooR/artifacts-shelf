@@ -14,6 +14,23 @@ And I ship it.
 
 
 
+# MAX Gateway
+
+![MAX Gateway](assets/max-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/max-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/max-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/max-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/max-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/max-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [API Specification](docs/messenger-gateway.md)
+
+MAX Gateway connects your application to a MAX bot. Use the gateway to send messages, files, and buttons. It forwards incoming messages and button presses to your application via HTTP callbacks. The gateway holds the bot token and queues incoming events in SQLite.
+
+
+
 ## YooKassa Payment Gateway
 
 ![banner](assets/yookassa-gateway.jpg)

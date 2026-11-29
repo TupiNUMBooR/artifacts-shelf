@@ -14,6 +14,23 @@
 
 
 
+# Шлюз для MAX
+
+![MAX Gateway](assets/max-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/max-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/max-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/max-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/max-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/max-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [Спецификация API](docs/messenger-gateway.md)
+
+MAX Gateway подключает ваше приложение к боту в MAX. Через шлюз можно отправлять сообщения, файлы и кнопки. Входящие сообщения и нажатия кнопок шлюз передаёт вашему приложению HTTP-запросами. Токен бота хранится в шлюзе, а очередь входящих событий — в SQLite.
+
+
+
 ## Платёжный шлюз для ЮKassa
 
 ![banner](assets/yookassa-gateway.jpg)
