@@ -12,6 +12,36 @@
 
 
 
+# Платёжный шлюз для ЮKassa
+
+![banner](assets/yookassa-gateway.jpg)
+
+Легковесный автономный платёжный шлюз для ЮKassa. Go, SQLite, автоматическое отслеживание платежей и HTTP-колбэки. Без внешних БД, брокеров сообщений, публичного IP и входящих вебхуков.
+
+- 📦 Размер Docker-образа: ~5 МБ.
+- 🪶 Потребление оперативной памяти: ~10 МБ.
+
+```mermaid
+sequenceDiagram
+    participant A as Приложение
+    participant G as Gateway
+    participant Y as ЮKassa
+    A->>G: POST /payments
+    G->>Y: Создание платежа
+    Y-->>G: Платёж
+    G-->>A: Ссылка на оплату
+    loop До завершения платежа
+        G->>Y: Проверка статуса
+        Y-->>G: Статус платежа
+    end
+    G->>A: HTTP Callback
+    A-->>G: 2xx
+```
+
+[Документация](https://tupinumboor.github.io/yookassa-gateway-public/)
+
+
+
 ## Автогенерация YouTube Shorts
 
 ![](assets/Quiet_Wow.jpg)
@@ -58,7 +88,7 @@ Telegram-бот, который скачивает YouTube-видео через
 
 
 
-# pipeline-cleaner
+## pipeline-cleaner
 
 ![](assets/pipeline-cleaner.jpg)
 
@@ -73,7 +103,7 @@ Telegram-бот, который скачивает YouTube-видео через
 
 
 
-# youtube-uploader
+## youtube-uploader
 
 ![](assets/youtube-uploader-3.jpg)
 

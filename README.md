@@ -12,6 +12,36 @@ And I ship it.
 
 
 
+# YooKassa Payment Gateway
+
+![banner](assets/yookassa-gateway.jpg)
+
+Lightweight, self-contained payment gateway for YooKassa. Built with Go and SQLite, featuring automatic payment status tracking and HTTP callbacks. No external databases, message brokers, public IP addresses, or incoming webhooks required.
+
+- 📦 Docker image size: ~5 MB.
+- 🪶 Memory usage: ~10 MB.
+
+```mermaid
+sequenceDiagram
+    participant A as Application
+    participant G as Gateway
+    participant Y as YooKassa
+    A->>G: POST /payments
+    G->>Y: Create payment
+    Y-->>G: Payment
+    G-->>A: Payment URL
+    loop Until payment is finalized
+        G->>Y: Check payment status
+        Y-->>G: Payment status
+    end
+    G->>A: HTTP Callback
+    A-->>G: 2xx
+```
+
+[Documentation](https://tupinumboor.github.io/yookassa-gateway-public/)
+
+
+
 ## Automated Shorts Production Pipeline
 
 ![](assets/Quiet_Wow.jpg)
@@ -56,7 +86,9 @@ Automated CI/CD pipeline: builds multiple Docker images and deploys them to a co
 
 ![](assets/yt-dlp-tg-bot_pipeline.png)
 
-# pipeline-cleaner
+
+
+## pipeline-cleaner
 
 ![](assets/pipeline-cleaner.jpg)
 
@@ -71,7 +103,7 @@ Tiny Docker service that periodically deletes old directories from mounted folde
 
 
 
-# youtube-uploader
+## youtube-uploader
 
 ![](assets/youtube-uploader-3.jpg)
 
