@@ -12,7 +12,7 @@ And I ship it.
 
 
 
-# YooKassa Payment Gateway
+## YooKassa Payment Gateway
 
 ![banner](assets/yookassa-gateway.jpg)
 
@@ -58,6 +58,16 @@ Fully automated AI pipeline:
 ~$0.50 per video
 
 Currently paused, thinking about what this project should mutate into next
+
+
+
+## AIR SDK Docker
+
+[![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
+
+Ubuntu-based Docker image with HARMAN AIR SDK for building ActionScript 3 applications and Android packages.
+
+[GitHub](https://github.com/TupiNUMBooR/AIRSDK-docker)
 
 
 

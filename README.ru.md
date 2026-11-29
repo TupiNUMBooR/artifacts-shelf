@@ -12,7 +12,7 @@
 
 
 
-# Платёжный шлюз для ЮKassa
+## Платёжный шлюз для ЮKassa
 
 ![banner](assets/yookassa-gateway.jpg)
 
@@ -39,6 +39,16 @@ sequenceDiagram
 ```
 
 [Документация](https://tupinumboor.github.io/yookassa-gateway-public/)
+
+
+
+## AIR SDK в Docker
+
+[![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
+
+Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки приложений на ActionScript 3 и Android-пакетов.
+
+[GitHub](https://github.com/TupiNUMBooR/AIRSDK-docker)
 
 
 
