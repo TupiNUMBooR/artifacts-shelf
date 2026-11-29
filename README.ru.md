@@ -74,6 +74,7 @@ sequenceDiagram
 ## AIR SDK в Docker
 
 [![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
+[![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)](https://github.com/TupiNUMBooR/AIRSDK-docker/pkgs/container/airsdk-docker)
 
 Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки приложений на ActionScript 3 и Android-пакетов.
 
@@ -124,9 +125,9 @@ Telegram-бот, который скачивает YouTube-видео через
 
 ## youtube-uploader
 
-![](assets/youtube-uploader-3.jpg)
+![](assets/youtube-uploader-4.jpg)
 
-Маленький Docker сервис, который загружает подготовленные папки из `./.workspace` на YouTube.
+Легковесный HTTP-сервис для загрузки видео на один или несколько YouTube-каналов.
 
 ![CI/CD](https://github.com/TupiNUMBooR/youtube-uploader/actions/workflows/ci-cd.yml/badge.svg)
 ![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/youtube-uploader)
@@ -135,13 +136,14 @@ Telegram-бот, который скачивает YouTube-видео через
 ![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/youtube-uploader?logo=python)
 ![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)
 
-Другой инструмент создаёт папку с:
+Сервис предоставляет REST API для автоматической публикации видео на YouTube.
 
-* видео
-* метаданными
-* необязательной превьюшкой
-
-`youtube-uploader` сканирует workspace, загружает готовые папки, записывает маркеры результата и отправляет уведомления в Telegram.
+- Поддержка нескольких каналов с независимой OAuth-авторизацией.
+- Загрузка видео, метаданных и обложек одним HTTP-запросом.
+- Многоязычные названия и описания.
+- Настройка видимости и отложенная публикация.
+- Автоматические повторные попытки при временных ошибках API.
+- Развёртывание через Docker.
 
 [GitHub](https://github.com/TupiNUMBooR/youtube-uploader)
 

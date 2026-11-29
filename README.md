@@ -74,6 +74,7 @@ Currently paused, thinking about what this project should mutate into next
 ## AIR SDK Docker
 
 [![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
+[![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)](https://github.com/TupiNUMBooR/AIRSDK-docker/pkgs/container/airsdk-docker)
 
 Ubuntu-based Docker image with HARMAN AIR SDK for building ActionScript 3 applications and Android packages.
 
@@ -124,9 +125,9 @@ Tiny Docker service that periodically deletes old directories from mounted folde
 
 ## youtube-uploader
 
-![](assets/youtube-uploader-3.jpg)
+![](assets/youtube-uploader-4.jpg)
 
-Tiny Docker service that uploads prepared folders from `./.workspace` to YouTube.
+Small HTTP service for uploading videos to one or more YouTube channels.
 
 ![CI/CD](https://github.com/TupiNUMBooR/youtube-uploader/actions/workflows/ci-cd.yml/badge.svg)
 ![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/youtube-uploader)
@@ -135,13 +136,14 @@ Tiny Docker service that uploads prepared folders from `./.workspace` to YouTube
 ![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/youtube-uploader?logo=python)
 ![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)
 
-Another tool creates a folder with:
+The service provides a REST API for automated video publishing on YouTube.
 
-* video
-* metadata
-* optional thumbnail
-
-`youtube-uploader` scans the workspace, uploads ready folders, writes result markers, and sends Telegram notifications.
+- Multiple channels with independent OAuth authorization.
+- Video, metadata, and thumbnail uploads in a single HTTP request.
+- Multilingual titles and descriptions.
+- Privacy settings and scheduled publishing.
+- Automatic retries on temporary API errors.
+- Docker-based deployment.
 
 [GitHub](https://github.com/TupiNUMBooR/youtube-uploader)
 
