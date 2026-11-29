@@ -87,10 +87,9 @@ Ubuntu-based Docker image with HARMAN AIR SDK for building ActionScript 3 applic
 
 A Telegram bot that downloads YouTube videos using `yt-dlp`, exposes them via a temporary HTTP link, and sends the result back to Telegram
 
-<img src="assets/yt-dlp-tg-bot_telegram_qr.jpg" width="300">
 <img src="assets/yt-dlp-tg-bot_avatar.jpg" width="300">
 
-[@ytdlp_202604_bot](https://t.me/ytdlp_202604_bot) \| [GitHub](https://github.com/TupiNUMBooR/yt-dlp-tg-bot)
+[GitHub](https://github.com/TupiNUMBooR/yt-dlp-tg-bot)
 
 ---
 
