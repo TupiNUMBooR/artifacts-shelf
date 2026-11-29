@@ -35,6 +35,13 @@ MAX Gateway connects your application to a MAX bot. Use the gateway to send mess
 
 ![banner](assets/yookassa-gateway.jpg)
 
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/yookassa-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yookassa-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/yookassa-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/yookassa-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/yookassa-gateway)
+
 Lightweight, self-contained payment gateway for YooKassa. Built with Go and SQLite, featuring automatic payment status tracking and HTTP callbacks. No external databases, message brokers, public IP addresses, or incoming webhooks required.
 
 - 📦 Docker image size: ~5 MB.

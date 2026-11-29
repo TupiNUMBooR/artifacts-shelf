@@ -35,6 +35,13 @@ MAX Gateway подключает ваше приложение к боту в MA
 
 ![banner](assets/yookassa-gateway.jpg)
 
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/yookassa-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yookassa-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/yookassa-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/yookassa-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/yookassa-gateway)
+
 Легковесный автономный платёжный шлюз для ЮKassa. Go, SQLite, автоматическое отслеживание платежей и HTTP-колбэки. Без внешних БД, брокеров сообщений, публичного IP и входящих вебхуков.
 
 - 📦 Размер Docker-образа: ~5 МБ.
