@@ -42,6 +42,16 @@ sequenceDiagram
 
 
 
+# Шура | ИИ-помощница
+
+![](assets/shura-ai.jpg)
+
+Шура 💜 — хитрая цифровая девчонка на базе ChatGPT, живущая в мессенджере MAX. Поможет разобраться с чем угодно, подкинет неожиданную идею и иногда подколет. Ну, разберёмся!
+
+[GitHub](https://github.com/TupiNUMBooR/shura-ai)
+
+
+
 ## AIR SDK в Docker
 
 [![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)

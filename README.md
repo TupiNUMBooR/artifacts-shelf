@@ -42,6 +42,16 @@ sequenceDiagram
 
 
 
+# Shura | AI Assistant
+
+![](assets/shura-ai.jpg)
+
+Shura 💜 is a witty digital girl powered by ChatGPT, living in the MAX messenger. She helps you figure things out, sparks unexpected ideas, and occasionally teases you.
+
+[GitHub](https://github.com/TupiNUMBooR/shura-ai)
+
+
+
 ## Automated Shorts Production Pipeline
 
 ![](assets/Quiet_Wow.jpg)
