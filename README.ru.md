@@ -50,7 +50,9 @@ sequenceDiagram
 
 Шура 💜 — хитрая цифровая девчонка на базе ChatGPT, живущая в мессенджере MAX. Поможет разобраться с чем угодно, подкинет неожиданную идею и иногда подколет. Ну, разберёмся!
 
-[GitHub](https://github.com/TupiNUMBooR/shura-ai)
+[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [Шура в MAX](https://max.ru/se15038256_bot)
+
+<img src="assets/shura-ai-qr.png" width="300">
 
 
 

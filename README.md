@@ -50,7 +50,10 @@ sequenceDiagram
 
 Shura 💜 is a witty digital girl powered by ChatGPT, living in the MAX messenger. She helps you figure things out, sparks unexpected ideas, and occasionally teases you.
 
-[GitHub](https://github.com/TupiNUMBooR/shura-ai)
+[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [Shura on MAX](https://max.ru/se15038256_bot)
+
+<img src="assets/shura-ai-qr.png" width="300">
+
 
 
 
