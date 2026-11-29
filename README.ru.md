@@ -10,6 +10,8 @@
 
 [GitHub](https://github.com/TupiNUMBooR) \| [itch.io](https://tupinumboor.itch.io) \| [YouTube](https://www.youtube.com/@SpaceDreamer1111) \| [Telegram](https://t.me/TupiNUMBooR)
 
+**Полка Артефактов:** [GitHub Pages](https://tupinumboor.github.io/artifacts-shelf/) | [GitHub](https://github.com/TupiNUMBooR/artifacts-shelf)
+
 
 
 ## Платёжный шлюз для ЮKassa
