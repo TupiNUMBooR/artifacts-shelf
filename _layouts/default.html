@@ -208,6 +208,17 @@
       position: relative;
       z-index: 3;
     }
+
+    .mermaid-diagram {
+      max-width: 100%;
+      overflow-x: auto;
+      text-align: center;
+    }
+
+    .mermaid-diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
   </style>
 </head>
 
@@ -400,6 +411,48 @@
         particle.addEventListener('animationend', () => particle.remove(), { once: true });
       }
     })();
+  </script>
+  <script type="module">
+    const selector = 'pre > code.language-mermaid';
+    if (document.querySelector(selector)) {
+      try {
+        const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
+        mermaid.initialize({ startOnLoad: false, theme: 'dark', securityLevel: 'strict' });
+        let rendering = false;
+        let counter = 0;
+
+        async function renderVisibleDiagrams() {
+          if (rendering) return;
+          rendering = true;
+          try {
+            for (const code of document.querySelectorAll(selector)) {
+              if (!code.getClientRects().length || code.dataset.mermaidAttempted) continue;
+              code.dataset.mermaidAttempted = 'true';
+              try {
+                const { svg } = await mermaid.render(`shelf-mermaid-${++counter}`, code.textContent);
+                const diagram = document.createElement('div');
+                diagram.className = 'mermaid-diagram';
+                diagram.innerHTML = svg;
+                code.parentElement.replaceWith(diagram);
+              } catch (error) {
+                console.warn('Mermaid diagram could not be rendered:', error);
+              }
+            }
+          } finally {
+            rendering = false;
+            if ([...document.querySelectorAll(selector)].some(code =>
+              code.getClientRects().length && !code.dataset.mermaidAttempted)) {
+              void renderVisibleDiagrams();
+            }
+          }
+        }
+
+        document.getElementById('language-select')?.addEventListener('change', renderVisibleDiagrams);
+        await renderVisibleDiagrams();
+      } catch (error) {
+        console.warn('Mermaid could not be loaded:', error);
+      }
+    }
   </script>
 </body>
 </html>
