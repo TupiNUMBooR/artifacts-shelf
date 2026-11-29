@@ -56,18 +56,26 @@ Shura 💜 is a witty digital girl powered by ChatGPT, living in the MAX messeng
 
 ![](assets/Quiet_Wow.jpg)
 
-[Quiet Wow \| YouTube](https://www.youtube.com/@QuietWow999)
+Fully automated AI-powered pipeline for producing and publishing YouTube Shorts.
 
-Fully automated AI pipeline:
-- ChatGPT → script + metadata + validation
-- TTS → voiceover
-- Sora → video generation
-- video assembly
-- automatic YouTube publishing
+- ChatGPT → script generation, metadata, and validation.
+- TTS → voiceover generation.
+- Automated video generation and assembly.
+- Multilingual titles and descriptions.
+- Automatic publishing across multiple YouTube channels.
+- Scheduled publishing.
+- Automatic retries and error handling.
+- Telegram bot notifications with publishing results, video links, and error reports.
 
-~$0.50 per video
+Production cost: ~$0.05 per video.
 
-Currently paused, thinking about what this project should mutate into next
+### YouTube Channels
+
+- [Quiet Wow](https://www.youtube.com/@QuietWow999)
+- [Внутренний чердак](https://www.youtube.com/@vnutrenniy.cherdak/shorts)
+- [Вне привычки](https://www.youtube.com/@VnePrivychki)
+
+**Status:** Active, continuously evolving.
 
 
 
