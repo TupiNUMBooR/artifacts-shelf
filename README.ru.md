@@ -52,16 +52,6 @@ sequenceDiagram
 
 
 
-## AIR SDK в Docker
-
-[![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
-
-Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки приложений на ActionScript 3 и Android-пакетов.
-
-[GitHub](https://github.com/TupiNUMBooR/AIRSDK-docker)
-
-
-
 ## Автогенерация YouTube Shorts
 
 ![](assets/Quiet_Wow.jpg)
@@ -78,6 +68,16 @@ Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки п�
 ~$0.50 за ролик
 
 Сейчас на паузе, думаю, во что мутировать дальше
+
+
+
+## AIR SDK в Docker
+
+[![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
+
+Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки приложений на ActionScript 3 и Android-пакетов.
+
+[GitHub](https://github.com/TupiNUMBooR/AIRSDK-docker)
 
 
 
