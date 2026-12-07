@@ -14,6 +14,74 @@ And I ship it.
 
 
 
+# OpenAI Gateway
+
+![OpenAI Gateway](assets/openai-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/openai-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/openai-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/openai-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/openai-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/openai-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/openai-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/openai-gateway)
+
+HTTP gateway for generating responses and images, transcribing audio, and uploading files to OpenAI. It calculates the cost of generation and transcription requests in USD using the model, reported usage, and its pricing table.
+
+
+
+# NPD Gateway
+
+![NPD Gateway](assets/npd-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/npd-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/npd-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/npd-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/npd-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/npd-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/npd-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/npd-gateway)
+
+HTTP gateway to Russia’s My Tax service for issuing, retrieving, and voiding self-employment tax receipts.
+
+
+
+# go-logger
+
+![go-logger](assets/go-logger.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/go-logger)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/go-logger)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/go-logger/ci.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/go-logger?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/go-logger)
+
+[GitHub](https://github.com/TupiNUMBooR/go-logger) | [Go Package](https://pkg.go.dev/github.com/tupinumboor/go-logger)
+
+Minimal Go logger that writes to `stderr` with a log level and a UTC timestamp. Set `DEBUG_LOGS=true` to enable debug messages.
+
+
+
+# Semantic Store
+
+![Semantic Store](assets/semantic-store.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/semantic-store)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/semantic-store)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/semantic-store/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/semantic-store?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/semantic-store)
+
+[GitHub](https://github.com/TupiNUMBooR/semantic-store) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/semantic-store)
+
+REST API for storing text, images, and audio and searching by meaning across all three. Built with Go, SQLite, sqlite-vec, FFmpeg, and Ollama.
+
+
+
 # MAX Gateway
 
 ![MAX Gateway](assets/max-gateway.avif)
@@ -25,7 +93,7 @@ And I ship it.
 ![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/max-gateway?logo=go)
 ![License](https://img.shields.io/github/license/TupiNUMBooR/max-gateway)
 
-[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [API Specification](docs/messenger-gateway.md)
+[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [API Specification](https://github.com/TupiNUMBooR/max-gateway/blob/HEAD/docs/messenger-gateway.md)
 
 MAX Gateway connects your application to a MAX bot. Use the gateway to send messages, files, and buttons. It forwards incoming messages and button presses to your application via HTTP callbacks. The gateway holds the bot token and queues incoming events in SQLite.
 
@@ -64,7 +132,7 @@ sequenceDiagram
     A-->>G: 2xx
 ```
 
-[Documentation](https://tupinumboor.github.io/yookassa-gateway-public/)
+[GitHub](https://github.com/TupiNUMBooR/yookassa-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/yookassa-gateway)
 
 
 

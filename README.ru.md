@@ -14,6 +14,74 @@
 
 
 
+# Шлюз для OpenAI
+
+![OpenAI Gateway](assets/openai-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/openai-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/openai-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/openai-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/openai-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/openai-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/openai-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/openai-gateway)
+
+HTTP-шлюз к OpenAI для генерации ответов и изображений, транскрипции аудио и загрузки файлов. Шлюз рассчитывает стоимость генерации и транскрипции в долларах по модели, данным `usage` и таблице тарифов.
+
+
+
+# Шлюз для НПД
+
+![NPD Gateway](assets/npd-gateway.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/npd-gateway)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/npd-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/npd-gateway/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/npd-gateway?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/npd-gateway)
+
+[GitHub](https://github.com/TupiNUMBooR/npd-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/npd-gateway)
+
+HTTP-шлюз к «Моему налогу» для выпуска, получения и аннулирования чеков НПД.
+
+
+
+# go-logger
+
+![go-logger](assets/go-logger.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/go-logger)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/go-logger)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/go-logger/ci.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/go-logger?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/go-logger)
+
+[GitHub](https://github.com/TupiNUMBooR/go-logger) | [Пакет Go](https://pkg.go.dev/github.com/tupinumboor/go-logger)
+
+Минималистичный логгер для Go. Пишет в `stderr` с меткой уровня и временем UTC. Для сообщений уровня `DEBUG` задайте `DEBUG_LOGS=true`.
+
+
+
+# Semantic Store
+
+![Semantic Store](assets/semantic-store.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/semantic-store)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/semantic-store)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/semantic-store/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/semantic-store?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/semantic-store)
+
+[GitHub](https://github.com/TupiNUMBooR/semantic-store) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/semantic-store)
+
+Хранилище текстов, изображений и аудио с REST API и поиском по смыслу между всеми тремя типами данных. Использует Go, SQLite, sqlite-vec, FFmpeg и Ollama.
+
+
+
 # Шлюз для MAX
 
 ![MAX Gateway](assets/max-gateway.avif)
@@ -25,7 +93,7 @@
 ![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/max-gateway?logo=go)
 ![License](https://img.shields.io/github/license/TupiNUMBooR/max-gateway)
 
-[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [Спецификация API](docs/messenger-gateway.md)
+[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [Спецификация API](https://github.com/TupiNUMBooR/max-gateway/blob/HEAD/docs/messenger-gateway.md)
 
 MAX Gateway подключает ваше приложение к боту в MAX. Через шлюз можно отправлять сообщения, файлы и кнопки. Входящие сообщения и нажатия кнопок шлюз передаёт вашему приложению HTTP-запросами. Токен бота хранится в шлюзе, а очередь входящих событий — в SQLite.
 
@@ -64,7 +132,7 @@ sequenceDiagram
     A-->>G: 2xx
 ```
 
-[Документация](https://tupinumboor.github.io/yookassa-gateway-public/)
+[GitHub](https://github.com/TupiNUMBooR/yookassa-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/yookassa-gateway)
 
 
 
