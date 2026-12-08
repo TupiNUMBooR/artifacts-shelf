@@ -27,7 +27,7 @@
 
 [GitHub](https://github.com/TupiNUMBooR/openai-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/openai-gateway)
 
-HTTP-шлюз к OpenAI для генерации ответов и изображений, транскрипции аудио и загрузки файлов. Шлюз рассчитывает стоимость генерации и транскрипции в долларах по модели, данным `usage` и таблице тарифов.
+HTTP-шлюз к OpenAI для генерации ответов и изображений, транскрипции аудио и загрузки файлов. Поддерживает веб-поиск и рассчитывает стоимость в долларах по данным об использовании и таблице тарифов, включая платные вызовы поиска.
 
 
 
@@ -44,7 +44,7 @@ HTTP-шлюз к OpenAI для генерации ответов и изобра
 
 [GitHub](https://github.com/TupiNUMBooR/npd-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/npd-gateway)
 
-HTTP-шлюз к «Моему налогу» для выпуска, получения и аннулирования чеков НПД.
+HTTP-шлюз к «Моему налогу» для выпуска, получения и аннулирования чеков НПД. При выпуске возвращает ссылку на печатную форму чека.
 
 
 
@@ -95,13 +95,30 @@ HTTP-шлюз к «Моему налогу» для выпуска, получе
 
 [GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [Спецификация API](https://github.com/TupiNUMBooR/max-gateway/blob/HEAD/docs/messenger-gateway.md)
 
-MAX Gateway подключает ваше приложение к боту в MAX. Через шлюз можно отправлять сообщения, файлы и кнопки. Входящие сообщения и нажатия кнопок шлюз передаёт вашему приложению HTTP-запросами. Токен бота хранится в шлюзе, а очередь входящих событий — в SQLite.
+MAX Gateway подключает приложение к боту в MAX. Шлюз отправляет обычный текст или Markdown, файлы и кнопки и делит длинные сообщения на части. Входящие события сохраняет в SQLite и передаёт сообщения и нажатия кнопок через HTTP-колбэки.
+
+
+
+# Логи Docker в MAX
+
+![Docker Logs to MAX](assets/docker-logs-to-max.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/docker-logs-to-max)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/docker-logs-to-max)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/docker-logs-to-max/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/docker-logs-to-max?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/docker-logs-to-max)
+
+[GitHub](https://github.com/TupiNUMBooR/docker-logs-to-max) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/docker-logs-to-max)
+
+Собирает логи одного проекта Docker Compose и отправляет их в MAX. Отладочный чат получает логи пачками, а чат алертов — предупреждения и ошибки с соседними строками, уведомления `ALERT` и `SUCCESS`, а также сообщения о запуске и остановке сборщика.
 
 
 
 ## Платёжный шлюз для ЮKassa
 
-![banner](assets/yookassa-gateway.jpg)
+![Платёжный шлюз для ЮKassa](assets/yookassa-gateway.avif)
 
 ![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/yookassa-gateway)
 ![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yookassa-gateway)
@@ -138,11 +155,18 @@ sequenceDiagram
 
 # Шура | ИИ-помощница
 
-![](assets/shura-ai.jpg)
+![Шура — ИИ-помощница](assets/shura-ai.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/shura-ai)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/shura-ai)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/shura-ai/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/shura-ai?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/shura-ai)
 
 Шура 💜 — хитрая цифровая девчонка на базе ChatGPT, живущая в мессенджере MAX. Поможет разобраться с чем угодно, подкинет неожиданную идею и иногда подколет. Ну, разберёмся!
 
-[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [Шура в MAX](https://max.ru/se15038256_bot)
+[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/shura-ai) | [Шура в MAX](https://web.max.ru/829005994)
 
 <img src="assets/shura-ai-qr.png" width="300">
 

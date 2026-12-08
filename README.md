@@ -27,7 +27,7 @@ And I ship it.
 
 [GitHub](https://github.com/TupiNUMBooR/openai-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/openai-gateway)
 
-HTTP gateway for generating responses and images, transcribing audio, and uploading files to OpenAI. It calculates the cost of generation and transcription requests in USD using the model, reported usage, and its pricing table.
+HTTP gateway for generating responses and images, transcribing audio, and uploading files to OpenAI. It supports web search and uses reported usage and its pricing table to calculate costs in USD, including billed searches.
 
 
 
@@ -44,7 +44,7 @@ HTTP gateway for generating responses and images, transcribing audio, and upload
 
 [GitHub](https://github.com/TupiNUMBooR/npd-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/npd-gateway)
 
-HTTP gateway to Russia’s My Tax service for issuing, retrieving, and voiding self-employment tax receipts.
+HTTP gateway to Russia’s My Tax service for issuing, retrieving, and voiding self-employment tax receipts. When it issues a receipt, it returns a link to the printable version.
 
 
 
@@ -95,13 +95,30 @@ REST API for storing text, images, and audio and searching by meaning across all
 
 [GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [API Specification](https://github.com/TupiNUMBooR/max-gateway/blob/HEAD/docs/messenger-gateway.md)
 
-MAX Gateway connects your application to a MAX bot. Use the gateway to send messages, files, and buttons. It forwards incoming messages and button presses to your application via HTTP callbacks. The gateway holds the bot token and queues incoming events in SQLite.
+MAX Gateway connects your application to a MAX bot. It sends plain text or Markdown, files, and buttons, and splits long messages into parts. It queues incoming events in SQLite and forwards messages and button presses via HTTP callbacks.
+
+
+
+# Docker Logs to MAX
+
+![Docker Logs to MAX](assets/docker-logs-to-max.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/docker-logs-to-max)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/docker-logs-to-max)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/docker-logs-to-max/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/docker-logs-to-max?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/docker-logs-to-max)
+
+[GitHub](https://github.com/TupiNUMBooR/docker-logs-to-max) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/docker-logs-to-max)
+
+Collects logs from a Docker Compose project and sends them to MAX. The debug chat receives batches of logs, and the alerts chat receives warnings and errors with surrounding lines, explicit alerts and success messages, and notices when the collector starts or shuts down.
 
 
 
 ## YooKassa Payment Gateway
 
-![banner](assets/yookassa-gateway.jpg)
+![YooKassa Payment Gateway](assets/yookassa-gateway.avif)
 
 ![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/yookassa-gateway)
 ![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yookassa-gateway)
@@ -138,11 +155,18 @@ sequenceDiagram
 
 # Shura | AI Assistant
 
-![](assets/shura-ai.jpg)
+![Shura | AI Assistant](assets/shura-ai.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/shura-ai)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/shura-ai)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/shura-ai/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/shura-ai?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/shura-ai)
 
 Shura 💜 is a witty digital girl powered by ChatGPT, living in the MAX messenger. She helps you figure things out, sparks unexpected ideas, and occasionally teases you.
 
-[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [Shura on MAX](https://max.ru/se15038256_bot)
+[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/shura-ai) | [Shura on MAX](https://web.max.ru/829005994)
 
 <img src="assets/shura-ai-qr.png" width="300">
 
