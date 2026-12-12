@@ -14,6 +14,23 @@ And I ship it.
 
 
 
+# go-docker-template
+
+![go-docker-template](assets/go-docker-template.avif)
+
+![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/go-docker-template)
+![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/go-docker-template)
+![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/go-docker-template/release.yml?label=build&logo=githubactions)
+
+![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/go-docker-template?logo=go)
+![License](https://img.shields.io/github/license/TupiNUMBooR/go-docker-template)
+
+[GitHub](https://github.com/TupiNUMBooR/go-docker-template)
+
+Minimal Go project template with Docker support, a Hello World HTTP server, and tests. It includes repository configuration and a license and uses only the Go standard library.
+
+
+
 # OpenAI Gateway
 
 ![OpenAI Gateway](assets/openai-gateway.avif)
