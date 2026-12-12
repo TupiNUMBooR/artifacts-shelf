@@ -8,9 +8,9 @@
 Всё, что хочется собрать в моменте.
 И выпускаю это.
 
-[GitHub](https://github.com/TupiNUMBooR) \| [itch.io](https://tupinumboor.itch.io) \| [YouTube](https://www.youtube.com/@SpaceDreamer1111) \| [Telegram](https://t.me/TupiNUMBooR)
+[GitHub](https://github.com/tupinumboor) \| [itch.io](https://tupinumboor.itch.io) \| [YouTube](https://www.youtube.com/@SpaceDreamer1111) \| [Telegram](https://t.me/tupinumboor)
 
-**Полка Артефактов:** [GitHub Pages](https://tupinumboor.github.io/artifacts-shelf/) | [GitHub](https://github.com/TupiNUMBooR/artifacts-shelf)
+**Полка Артефактов:** [GitHub Pages](https://tupinumboor.github.io/artifacts-shelf/) | [GitHub](https://github.com/tupinumboor/artifacts-shelf)
 
 
 
@@ -18,14 +18,14 @@
 
 ![go-docker-template](assets/go-docker-template.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/go-docker-template)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/go-docker-template)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/go-docker-template/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/go-docker-template)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/go-docker-template)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/go-docker-template/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/go-docker-template?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/go-docker-template)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/go-docker-template?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/go-docker-template)
 
-[GitHub](https://github.com/TupiNUMBooR/go-docker-template)
+[GitHub](https://github.com/tupinumboor/go-docker-template)
 
 Минимальный шаблон проекта на Go с поддержкой Docker, простым HTTP-сервером Hello World и тестами. Включает настройки репозитория и лицензию, использует только стандартную библиотеку Go.
 
@@ -35,14 +35,14 @@
 
 ![OpenAI Gateway](assets/openai-gateway.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/openai-gateway)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/openai-gateway)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/openai-gateway/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/openai-gateway)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/openai-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/openai-gateway/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/openai-gateway?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/openai-gateway)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/openai-gateway?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/openai-gateway)
 
-[GitHub](https://github.com/TupiNUMBooR/openai-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/openai-gateway)
+[GitHub](https://github.com/tupinumboor/openai-gateway) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/openai-gateway)
 
 HTTP-шлюз к OpenAI для генерации ответов и изображений, транскрипции аудио и загрузки файлов. Поддерживает веб-поиск и рассчитывает стоимость в долларах по данным об использовании и таблице тарифов, включая платные вызовы поиска.
 
@@ -52,14 +52,14 @@ HTTP-шлюз к OpenAI для генерации ответов и изобра
 
 ![NPD Gateway](assets/npd-gateway.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/npd-gateway)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/npd-gateway)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/npd-gateway/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/npd-gateway)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/npd-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/npd-gateway/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/npd-gateway?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/npd-gateway)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/npd-gateway?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/npd-gateway)
 
-[GitHub](https://github.com/TupiNUMBooR/npd-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/npd-gateway)
+[GitHub](https://github.com/tupinumboor/npd-gateway) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/npd-gateway)
 
 HTTP-шлюз к «Моему налогу» для выпуска, получения и аннулирования чеков НПД. При выпуске возвращает ссылку на печатную форму чека.
 
@@ -69,14 +69,14 @@ HTTP-шлюз к «Моему налогу» для выпуска, получе
 
 ![go-logger](assets/go-logger.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/go-logger)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/go-logger)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/go-logger/ci.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/go-logger)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/go-logger)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/go-logger/ci.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/go-logger?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/go-logger)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/go-logger?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/go-logger)
 
-[GitHub](https://github.com/TupiNUMBooR/go-logger) | [Пакет Go](https://pkg.go.dev/github.com/tupinumboor/go-logger)
+[GitHub](https://github.com/tupinumboor/go-logger) | [Пакет Go](https://pkg.go.dev/github.com/tupinumboor/go-logger)
 
 Минималистичный логгер для Go. Пишет в `stderr` с меткой уровня и временем UTC. Для сообщений уровня `DEBUG` задайте `DEBUG_LOGS=true`.
 
@@ -86,14 +86,14 @@ HTTP-шлюз к «Моему налогу» для выпуска, получе
 
 ![Semantic Store](assets/semantic-store.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/semantic-store)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/semantic-store)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/semantic-store/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/semantic-store)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/semantic-store)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/semantic-store/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/semantic-store?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/semantic-store)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/semantic-store?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/semantic-store)
 
-[GitHub](https://github.com/TupiNUMBooR/semantic-store) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/semantic-store)
+[GitHub](https://github.com/tupinumboor/semantic-store) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/semantic-store)
 
 Хранилище текстов, изображений и аудио с REST API и поиском по смыслу между всеми тремя типами данных. Использует Go, SQLite, sqlite-vec, FFmpeg и Ollama.
 
@@ -103,14 +103,14 @@ HTTP-шлюз к «Моему налогу» для выпуска, получе
 
 ![MAX Gateway](assets/max-gateway.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/max-gateway)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/max-gateway)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/max-gateway/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/max-gateway)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/max-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/max-gateway/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/max-gateway?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/max-gateway)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/max-gateway?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/max-gateway)
 
-[GitHub](https://github.com/TupiNUMBooR/max-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/max-gateway) | [Спецификация API](https://github.com/TupiNUMBooR/max-gateway/blob/HEAD/docs/messenger-gateway.md)
+[GitHub](https://github.com/tupinumboor/max-gateway) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/max-gateway) | [Спецификация API](https://github.com/tupinumboor/max-gateway/blob/HEAD/docs/messenger-gateway.md)
 
 MAX Gateway подключает приложение к боту в MAX. Шлюз отправляет обычный текст или Markdown, файлы и кнопки и делит длинные сообщения на части. Входящие события сохраняет в SQLite и передаёт сообщения и нажатия кнопок через HTTP-колбэки.
 
@@ -120,14 +120,14 @@ MAX Gateway подключает приложение к боту в MAX. Шлю
 
 ![Docker Logs to MAX](assets/docker-logs-to-max.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/docker-logs-to-max)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/docker-logs-to-max)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/docker-logs-to-max/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/docker-logs-to-max)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/docker-logs-to-max)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/docker-logs-to-max/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/docker-logs-to-max?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/docker-logs-to-max)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/docker-logs-to-max?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/docker-logs-to-max)
 
-[GitHub](https://github.com/TupiNUMBooR/docker-logs-to-max) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/docker-logs-to-max)
+[GitHub](https://github.com/tupinumboor/docker-logs-to-max) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/docker-logs-to-max)
 
 Собирает логи одного проекта Docker Compose и отправляет их в MAX. Отладочный чат получает логи пачками, а чат алертов — предупреждения и ошибки с соседними строками, уведомления `ALERT` и `SUCCESS`, а также сообщения о запуске и остановке сборщика.
 
@@ -137,12 +137,12 @@ MAX Gateway подключает приложение к боту в MAX. Шлю
 
 ![Платёжный шлюз для ЮKassa](assets/yookassa-gateway.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/yookassa-gateway)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yookassa-gateway)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/yookassa-gateway/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/yookassa-gateway)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/yookassa-gateway)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/yookassa-gateway/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/yookassa-gateway?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/yookassa-gateway)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/yookassa-gateway?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/yookassa-gateway)
 
 Легковесный автономный платёжный шлюз для ЮKassa. Go, SQLite, автоматическое отслеживание платежей и HTTP-колбэки. Без внешних БД, брокеров сообщений, публичного IP и входящих вебхуков.
 
@@ -166,7 +166,7 @@ sequenceDiagram
     A-->>G: 2xx
 ```
 
-[GitHub](https://github.com/TupiNUMBooR/yookassa-gateway) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/yookassa-gateway)
+[GitHub](https://github.com/tupinumboor/yookassa-gateway) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/yookassa-gateway)
 
 
 
@@ -174,16 +174,16 @@ sequenceDiagram
 
 ![Шура — ИИ-помощница](assets/shura-ai.avif)
 
-![Latest Release](https://img.shields.io/github/v/release/TupiNUMBooR/shura-ai)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/shura-ai)
-![Build](https://img.shields.io/github/actions/workflow/status/TupiNUMBooR/shura-ai/release.yml?label=build&logo=githubactions)
+![Latest Release](https://img.shields.io/github/v/release/tupinumboor/shura-ai)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/shura-ai)
+![Build](https://img.shields.io/github/actions/workflow/status/tupinumboor/shura-ai/release.yml?label=build&logo=githubactions)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/shura-ai?logo=go)
-![License](https://img.shields.io/github/license/TupiNUMBooR/shura-ai)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/shura-ai?logo=go)
+![License](https://img.shields.io/github/license/tupinumboor/shura-ai)
 
 Шура 💜 — хитрая цифровая девчонка на базе ChatGPT, живущая в мессенджере MAX. Поможет разобраться с чем угодно, подкинет неожиданную идею и иногда подколет. Ну, разберёмся!
 
-[GitHub](https://github.com/TupiNUMBooR/shura-ai) | [GHCR](https://github.com/users/TupiNUMBooR/packages/container/package/shura-ai) | [Шура в MAX](https://web.max.ru/829005994)
+[GitHub](https://github.com/tupinumboor/shura-ai) | [GHCR](https://github.com/users/tupinumboor/packages/container/package/shura-ai) | [Шура в MAX](https://web.max.ru/829005994)
 
 <img src="assets/shura-ai-qr.png" width="300">
 
@@ -218,11 +218,11 @@ sequenceDiagram
 ## AIR SDK в Docker
 
 [![AIR SDK](https://img.shields.io/badge/AIR%20SDK-51.3.3.2-blue)](https://airsdk.harman.com/)
-[![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)](https://github.com/TupiNUMBooR/AIRSDK-docker/pkgs/container/airsdk-docker)
+[![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)](https://github.com/tupinumboor/AIRSDK-docker/pkgs/container/airsdk-docker)
 
 Docker-образ на базе Ubuntu с HARMAN AIR SDK для сборки приложений на ActionScript 3 и Android-пакетов.
 
-[GitHub](https://github.com/TupiNUMBooR/AIRSDK-docker)
+[GitHub](https://github.com/tupinumboor/AIRSDK-docker)
 
 
 
@@ -234,15 +234,15 @@ Telegram-бот, который скачивает YouTube-видео через
 
 <img src="assets/yt-dlp-tg-bot_avatar.jpg" width="300">
 
-[GitHub](https://github.com/TupiNUMBooR/yt-dlp-tg-bot)
+[GitHub](https://github.com/tupinumboor/yt-dlp-tg-bot)
 
 ---
 
-![CI/CD](https://github.com/TupiNUMBooR/yt-dlp-tg-bot/actions/workflows/ci-cd.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/yt-dlp-tg-bot)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/yt-dlp-tg-bot)
+![CI/CD](https://github.com/tupinumboor/yt-dlp-tg-bot/actions/workflows/ci-cd.yml/badge.svg)
+![Latest Release](https://img.shields.io/github/release/tupinumboor/yt-dlp-tg-bot)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/yt-dlp-tg-bot)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/yt-dlp-tg-bot?logo=gnubash)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/yt-dlp-tg-bot?logo=gnubash)
 ![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)
 ![Deploy](https://img.shields.io/badge/deploy-ssh-blue)
 
@@ -258,11 +258,11 @@ Telegram-бот, который скачивает YouTube-видео через
 
 Крошечный Docker-сервис, который периодически удаляет старые директории из примонтированных папок.
 
-![CI/CD](https://github.com/TupiNUMBooR/pipeline-cleaner/actions/workflows/ci-cd.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/pipeline-cleaner)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/pipeline-cleaner)
+![CI/CD](https://github.com/tupinumboor/pipeline-cleaner/actions/workflows/ci-cd.yml/badge.svg)
+![Latest Release](https://img.shields.io/github/release/tupinumboor/pipeline-cleaner)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/pipeline-cleaner)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/pipeline-cleaner?logo=gnubash)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/pipeline-cleaner?logo=gnubash)
 ![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)
 
 
@@ -273,11 +273,11 @@ Telegram-бот, который скачивает YouTube-видео через
 
 Легковесный HTTP-сервис для загрузки видео на один или несколько YouTube-каналов.
 
-![CI/CD](https://github.com/TupiNUMBooR/youtube-uploader/actions/workflows/ci-cd.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/youtube-uploader)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/youtube-uploader)
+![CI/CD](https://github.com/tupinumboor/youtube-uploader/actions/workflows/ci-cd.yml/badge.svg)
+![Latest Release](https://img.shields.io/github/release/tupinumboor/youtube-uploader)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/youtube-uploader)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/youtube-uploader?logo=python)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/youtube-uploader?logo=python)
 ![Docker](https://img.shields.io/badge/docker-ghcr-blue?logo=docker)
 
 Сервис предоставляет REST API для автоматической публикации видео на YouTube.
@@ -289,7 +289,7 @@ Telegram-бот, который скачивает YouTube-видео через
 - Автоматические повторные попытки при временных ошибках API.
 - Развёртывание через Docker.
 
-[GitHub](https://github.com/TupiNUMBooR/youtube-uploader)
+[GitHub](https://github.com/tupinumboor/youtube-uploader)
 
 
 
@@ -299,16 +299,16 @@ Telegram-бот, который скачивает YouTube-видео через
 
 VYRA — это минималистичный оверлей-дневник для рабочего стола: быстрые скриншоты, заметки и опциональный AI-контекст, чтобы фиксировать важное мгновенно, не ломая поток
 
-![Release](https://github.com/TupiNUMBooR/VYRA/actions/workflows/cicd.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/VYRA)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/VYRA)
+![Release](https://github.com/tupinumboor/VYRA/actions/workflows/cicd.yml/badge.svg)
+![Latest Release](https://img.shields.io/github/release/tupinumboor/VYRA)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/VYRA)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/VYRA?logo=csharp)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/VYRA?logo=csharp)
 ![.NET](https://img.shields.io/badge/.NET-8.0-blue)
 ![WPF](https://img.shields.io/badge/UI-WPF-blue)
 ![itch.io](https://img.shields.io/badge/deploy-itch.io-blue?logo=itchdotio)
 
-[itch.io](https://tupinumboor.itch.io/vyra) \| [GitHub](https://github.com/TupiNUMBooR/VYRA)
+[itch.io](https://tupinumboor.itch.io/vyra) \| [GitHub](https://github.com/tupinumboor/VYRA)
 
 Полностью автоматизированный пайплайн разработки: build → package → publish в itch.io
 
@@ -322,16 +322,16 @@ VYRA — это минималистичный оверлей-дневник д�
 
 Klip — это маленький десктопный питомец для Windows, который следует за курсором и запоминает буфер обмена
 
-![Release](https://github.com/TupiNUMBooR/pet/actions/workflows/release.yml/badge.svg)
-![Latest Release](https://img.shields.io/github/release/TupiNUMBooR/pet)
-![Release Date](https://img.shields.io/github/release-date/TupiNUMBooR/pet)
+![Release](https://github.com/tupinumboor/pet/actions/workflows/release.yml/badge.svg)
+![Latest Release](https://img.shields.io/github/release/tupinumboor/pet)
+![Release Date](https://img.shields.io/github/release-date/tupinumboor/pet)
 
-![Top Lang](https://img.shields.io/github/languages/top/TupiNUMBooR/pet?logo=csharp)
+![Top Lang](https://img.shields.io/github/languages/top/tupinumboor/pet?logo=csharp)
 ![.NET](https://img.shields.io/badge/.NET-8.0-blue)
 ![WinForms](https://img.shields.io/badge/UI-WinForms-blue)
 ![itch.io](https://img.shields.io/badge/deploy-itch.io-blue?logo=itchdotio)
 
-[itch.io](https://tupinumboor.itch.io/klip) \| [GitHub](https://github.com/TupiNUMBooR/pet)
+[itch.io](https://tupinumboor.itch.io/klip) \| [GitHub](https://github.com/tupinumboor/pet)
 
 Полностью автоматизированный пайплайн разработки: build → package → publish в itch.io
 
@@ -389,9 +389,9 @@ Klip — это маленький десктопный питомец для Wi
 
 ## Другие проекты / инструменты
 
-* **[Windows / WSL Scripts](https://github.com/TupiNUMBooR/scripts-windows)** — использую каждый день
-* **[Run AI Locally](https://github.com/TupiNUMBooR/ai)** — Ollama + Docker
-* **[Satisfactory Server](https://github.com/TupiNUMBooR/satisfactory-dedicated)** — Docker-настройка
-* **[Voice AI Bot](https://github.com/TupiNUMBooR/telegram-voice-ai-bot)** — отправляешь голос → получаешь голос
-* **[Weather Bot](https://github.com/TupiNUMBooR/froglyn)** — уведомления о погоде
-* **[AI Philosophy (rus)](https://gist.github.com/TupiNUMBooR/65f5df7f49c1f12828df2b26891311ea)** — как я думаю о разработке и AI
+* **[Windows / WSL Scripts](https://github.com/tupinumboor/scripts-windows)** — использую каждый день
+* **[Run AI Locally](https://github.com/tupinumboor/ai)** — Ollama + Docker
+* **[Satisfactory Server](https://github.com/tupinumboor/satisfactory-dedicated)** — Docker-настройка
+* **[Voice AI Bot](https://github.com/tupinumboor/telegram-voice-ai-bot)** — отправляешь голос → получаешь голос
+* **[Weather Bot](https://github.com/tupinumboor/froglyn)** — уведомления о погоде
+* **[AI Philosophy (rus)](https://gist.github.com/tupinumboor/65f5df7f49c1f12828df2b26891311ea)** — как я думаю о разработке и AI
